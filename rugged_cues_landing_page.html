@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rugged Cues | Premium Pool Club & Game Lounge</title>
+    <!-- Tailwind CSS for high-end modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        felt: {
+                            50: '#ebfef2',
+                            100: '#d0fce1',
+                            200: '#a5f8c6',
+                            300: '#69ee9f',
+                            400: '#00ff88', /* Primary brand neon green */
+                            500: '#00d66f',
+                            600: '#00b057',
+                            700: '#008a46',
+                            800: '#066d3a',
+                            900: '#075931',
+                            950: '#02321a',
+                        },
+                        dark: {
+                            950: '#050709',
+                            900: '#0B0F12',
+                            800: '#13191E',
+                            700: '#1E262F',
+                            600: '#2C3743',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+                        heading: ['Space Grotesk', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        /* Custom scrollbar to match club aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0B0F12;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1E262F;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #00ff88;
+        }
+    </style>
+</head>
+<body class="bg-dark-900 text-slate-100 min-h-screen selection:bg-felt-400 selection:text-dark-900 overflow-x-hidden">
+
+    <!-- Header / Nav -->
+    <header class="sticky top-0 z-50 bg-dark-900/90 backdrop-blur-md border-b border-white/5 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-felt-500 to-felt-300 flex items-center justify-center shadow-lg shadow-felt-500/20">
+                        <svg class="w-6 h-6 text-dark-900" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M20.5 3.5l-8 8m3-5l-8 8M6 18c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zM4 20l2-2"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="text-xl font-bold tracking-tight text-white block">RUGGED<span class="text-felt-400">CUES</span></span>
+                        <span class="text-[10px] tracking-widest text-felt-400 uppercase block -mt-1 font-semibold">Billiards & Game Lounge</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Nav Links -->
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="#about" class="text-sm font-medium text-slate-300 hover:text-felt-400 transition-colors">The Lounge</a>
+                    <a href="#rates-calc" class="text-sm font-medium text-slate-300 hover:text-felt-400 transition-colors">Pricing Simulator</a>
+                    <a href="#table-map" class="text-sm font-medium text-slate-300 hover:text-felt-400 transition-colors">Interactive Booking</a>
+                    <a href="#events" class="text-sm font-medium text-slate-300 hover:text-felt-400 transition-colors">Club Events</a>
+                </nav>
+
+                <!-- Action Button -->
+                <div class="flex items-center gap-4">
+                    <a href="#table-map" class="relative group inline-flex items-center justify-center p-0.5 overflow-hidden text-xs font-semibold text-white rounded-lg bg-gradient-to-br from-felt-400 to-emerald-600 hover:text-dark-900 transition-all duration-300">
+                        <span class="relative px-4 py-2 transition-all ease-in duration-300 bg-dark-900 rounded-md group-hover:bg-opacity-0">
+                            Book Table Now
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[85vh] flex items-center justify-center overflow-hidden pt-12 pb-20">
+        <!-- Background Gradient Graphics -->
+        <div class="absolute inset-0 bg-radial-gradient from-felt-500/10 via-transparent to-transparent pointer-events-none opacity-50"></div>
+        <div class="absolute -top-40 -right-40 w-96 h-96 bg-felt-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-emerald-600/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Text Intro -->
+                <div class="lg:col-span-7 space-y-8 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-felt-950 border border-felt-500/20 text-felt-400 text-xs font-semibold tracking-wide uppercase">
+                        <span class="w-2 h-2 rounded-full bg-felt-400 animate-pulse"></span>
+                        Premium Pool Hall & Lounge
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-[1.1] font-heading">
+                        Where Grit Meets <br>
+                        <span class="bg-gradient-to-r from-felt-400 to-emerald-400 bg-clip-text text-transparent">Championship Precision.</span>
+                    </h1>
+                    
+                    <p class="text-slate-300 text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Rugged Cues brings you tournament-spec Brunswick Gold Crown tables, custom gourmet sodas, craft mocktails, delicious gaming snacks, and a stellar community of passionate players. Perfect your geometry and host incredible parties.
+                    </p>
+
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4">
+                        <a href="#table-map" class="px-6 py-3.5 rounded-xl bg-felt-400 text-dark-900 font-bold hover:bg-felt-300 transition-all shadow-lg shadow-felt-400/20 hover:shadow-felt-400/30 transform hover:-translate-y-0.5">
+                            Reserve Interactive Table
+                        </a>
+                        <a href="#rates-calc" class="px-6 py-3.5 rounded-xl bg-white/5 text-white font-semibold hover:bg-white/10 border border-white/10 transition-all">
+                            Estimate Pricing
+                        </a>
+                    </div>
+
+                    <!-- Trust Stats -->
+                    <div class="grid grid-cols-3 gap-6 pt-6 border-t border-white/5 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <span class="block text-3xl font-bold text-white font-heading">10</span>
+                            <span class="text-xs text-slate-400">Pro-Spec Tables</span>
+                        </div>
+                        <div>
+                            <span class="block text-3xl font-bold text-white font-heading">2</span>
+                            <span class="text-xs text-slate-400">VIP Suites</span>
+                        </div>
+                        <div>
+                            <span class="block text-3xl font-bold text-white font-heading">4.9★</span>
+                            <span class="text-xs text-slate-400">Review Rating (450+)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Card / Live Cam Visual -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative z-10 rounded-3xl overflow-hidden border border-white/10 bg-dark-800 p-6 shadow-2xl shadow-black/50">
+                        <div class="relative h-64 rounded-2xl overflow-hidden mb-6">
+                            <!-- Premium Pool Imagery -->
+                            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=1000" 
+                                 alt="Rugged Cues Pool Table" 
+                                 class="w-full h-full object-cover brightness-75 hover:scale-105 transition-transform duration-700" />
+                            <div class="absolute inset-0 bg-gradient-to-t from-dark-800 to-transparent"></div>
+                            <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between">
+                                <span class="bg-dark-900/80 backdrop-blur-sm border border-white/10 text-xs font-semibold px-2.5 py-1 rounded-full text-felt-400">
+                                    Lounge Atmosphere
+                                </span>
+                                <span class="flex items-center gap-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold px-2.5 py-1 rounded-full">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Open Daily
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Mini Interactive Widget (Live status ticker) -->
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <h3 class="text-white font-bold text-lg font-heading">Real-Time Traffic</h3>
+                                <span class="text-xs text-slate-400" id="live-time-ticker">Updating...</span>
+                            </div>
+                            <div class="grid grid-cols-4 gap-2 text-xs">
+                                <div class="p-2 rounded-lg bg-dark-900 border border-white/5 text-center">
+                                    <span class="block text-[10px] text-slate-400 font-semibold">T-1</span>
+                                    <span class="inline-block w-2 h-2 rounded-full bg-red-500 mt-1" title="In Use"></span>
+                                </div>
+                                <div class="p-2 rounded-lg bg-dark-900 border border-white/5 text-center">
+                                    <span class="block text-[10px] text-slate-400 font-semibold">T-2</span>
+                                    <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 mt-1 animate-pulse" title="Ready"></span>
+                                </div>
+                                <div class="p-2 rounded-lg bg-dark-900 border border-white/5 text-center">
+                                    <span class="block text-[10px] text-slate-400 font-semibold">T-3</span>
+                                    <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 mt-1 animate-pulse" title="Ready"></span>
+                                </div>
+                                <div class="p-2 rounded-lg bg-dark-900 border border-white/5 text-center">
+                                    <span class="block text-[10px] text-slate-400 font-semibold">VIP-1</span>
+                                    <span class="inline-block w-2 h-2 rounded-full bg-red-500 mt-1" title="In Use"></span>
+                                </div>
+                            </div>
+                            <a href="#table-map" class="block w-full text-center py-2.5 bg-white/5 hover:bg-white/10 text-xs font-semibold text-felt-400 rounded-xl border border-white/5 hover:border-white/10 transition-all">
+                                View Interactive Map & Select Table
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Grid -->
+    <section id="about" class="py-24 bg-dark-800 relative border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-felt-400 font-bold uppercase text-xs tracking-widest block mb-2">Unmatched Experience</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white font-heading">Lounge Features Built For Players</h2>
+                <p class="text-slate-400 mt-4 text-base">Whether you are executing fine trick shots, competing in youth tournaments, or throwing an epic party, Rugged Cues has you covered.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="p-8 rounded-2xl bg-dark-900 border border-white/5 hover:border-felt-400/30 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-felt-500/10 flex items-center justify-center text-felt-400 mb-6 group-hover:scale-110 transition-transform">
+                        <!-- Custom Billiard Triangle SVG -->
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3l9 16H3L12 3z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white font-heading mb-2">Championship Felt</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Every table is outfitted with premium, professional-speed felt for exact ball control, balanced bounce, and zero drift.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="p-8 rounded-2xl bg-dark-900 border border-white/5 hover:border-felt-400/30 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-felt-500/10 flex items-center justify-center text-felt-400 mb-6 group-hover:scale-110 transition-transform">
+                        <!-- Cup / Soda Icon -->
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white font-heading mb-2">Craft Soda & Mocktail Bar</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Treat yourself to handcrafted specialty milkshakes, custom mocktails, gourmet craft sodas, delicious sliders, and warm soft pretzels.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="p-8 rounded-2xl bg-dark-900 border border-white/5 hover:border-felt-400/30 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-felt-500/10 flex items-center justify-center text-felt-400 mb-6 group-hover:scale-110 transition-transform">
+                        <!-- Trophy Icon -->
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5a2 2 0 10-2 2h2zm0 13a4 4 0 100-8 4 4 0 000 8z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white font-heading mb-2">Skill Academies</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Join our youth development leagues, weekly trick shot workshops, and community events run by certified billiard instructors.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Calculator Section -->
+    <section id="rates-calc" class="py-24 bg-dark-900 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Calc Text info -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-felt-400 font-bold uppercase text-xs tracking-widest block">No Hidden Fees</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white font-heading leading-tight">Interactive Price Estimator</h2>
+                    <p class="text-slate-400">
+                        Choose your style of table, how many hours you plan on playing, and pick optional refreshments to see your custom total. Real billing, simulated rates.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3">
+                            <span class="w-5 h-5 rounded-full bg-felt-500/20 text-felt-400 flex items-center justify-center text-xs font-bold">✓</span>
+                            <span class="text-slate-300 text-sm">Standard Brunswick Table: $15/hr</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="w-5 h-5 rounded-full bg-felt-500/20 text-felt-400 flex items-center justify-center text-xs font-bold">✓</span>
+                            <span class="text-slate-300 text-sm">VIP Private Suite (includes custom arcade console): $25/hr</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="w-5 h-5 rounded-full bg-felt-500/20 text-felt-400 flex items-center justify-center text-xs font-bold">✓</span>
+                            <span class="text-slate-300 text-sm">Afternoon discount (before 5:00 PM): 20% Off table rates</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Calculator Body -->
+                <div class="lg:col-span-7 bg-dark-800 border border-white/5 rounded-3xl p-6 sm:p-8 shadow-xl relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-felt-500/5 rounded-full blur-2xl pointer-events-none"></div>
+                    
+                    <h3 class="text-xl font-bold text-white mb-6 font-heading flex items-center gap-2">
+                        <span class="w-2 h-4 bg-felt-400 rounded"></span> Customize Your Session
+                    </h3>
+
+                    <div class="space-y-6">
+                        <!-- Table Type -->
+                        <div>
+                            <label class="block text-xs font-bold tracking-wider text-slate-400 uppercase mb-3">Table Experience</label>
+                            <div class="grid grid-cols-2 gap-4">
+                                <button type="button" onclick="setCalcTable('standard')" id="calc-tab-std" class="py-3.5 px-4 rounded-xl border text-left transition-all duration-300 bg-felt-400/10 border-felt-400 text-white">
+                                    <span class="block font-bold text-sm">Standard 9-Ft</span>
+                                    <span class="text-xs text-slate-400">$15 / hour</span>
+                                </button>
+                                <button type="button" onclick="setCalcTable('vip')" id="calc-tab-vip" class="py-3.5 px-4 rounded-xl border text-left transition-all duration-300 bg-dark-900 border-white/5 text-slate-400 hover:border-white/20">
+                                    <span class="block font-bold text-sm">VIP Suite Table</span>
+                                    <span class="text-xs text-slate-400">$25 / hour</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Duration Slider -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label class="block text-xs font-bold tracking-wider text-slate-400 uppercase">Play Duration</label>
+                                <span class="text-sm font-bold text-felt-400 font-heading" id="calc-hours-display">2 Hours</span>
+                            </div>
+                            <input type="range" id="calc-hours" min="1" max="6" value="2" oninput="updatePriceEstimate()" class="w-full h-2 bg-dark-900 rounded-lg appearance-none cursor-pointer accent-felt-400">
+                            <div class="flex justify-between text-[10px] text-slate-500 mt-1 px-1">
+                                <span>1 Hr</span>
+                                <span>2 Hrs</span>
+                                <span>3 Hrs</span>
+                                <span>4 Hrs</span>
+                                <span>5 Hrs</span>
+                                <span>6+ Hrs</span>
+                            </div>
+                        </div>
+
+                        <!-- Time of Day Select -->
+                        <div>
+                            <label class="block text-xs font-bold tracking-wider text-slate-400 uppercase mb-2">Time of Day (Rate Period)</label>
+                            <select id="calc-time" onchange="updatePriceEstimate()" class="w-full bg-dark-900 border border-white/10 rounded-xl px-4 py-3 text-sm text-slate-200 focus:outline-none focus:ring-1 focus:ring-felt-400">
+                                <option value="offpeak">Daytime Off-Peak (Before 5 PM - 20% Off Table)</option>
+                                <option value="peak" selected>Evening Peak Hour (After 5 PM - Standard Rate)</option>
+                            </select>
+                        </div>
+
+                        <!-- Add-ons Checklist -->
+                        <div>
+                            <label class="block text-xs font-bold tracking-wider text-slate-400 uppercase mb-3">Add Refreshments & Perks</label>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <label class="flex items-center gap-3 p-3 bg-dark-900 border border-white/5 rounded-xl cursor-pointer hover:border-white/10 select-none">
+                                    <input type="checkbox" id="calc-addon-soda" onchange="updatePriceEstimate()" class="rounded bg-dark-800 border-white/10 text-felt-400 focus:ring-felt-500 w-4 h-4">
+                                    <span class="text-xs text-slate-300">
+                                        Craft Soda Flight (+$8)
+                                    </span>
+                                </label>
+                                <label class="flex items-center gap-3 p-3 bg-dark-900 border border-white/5 rounded-xl cursor-pointer hover:border-white/10 select-none">
+                                    <input type="checkbox" id="calc-addon-sliders" onchange="updatePriceEstimate()" class="rounded bg-dark-800 border-white/10 text-felt-400 focus:ring-felt-500 w-4 h-4">
+                                    <span class="text-xs text-slate-300">
+                                        Gourmet Slider Platter (+$12)
+                                    </span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Final Display Output -->
+                        <div class="bg-dark-900 border border-white/5 rounded-2xl p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+                            <div>
+                                <span class="text-xs text-slate-400 block uppercase font-bold tracking-wider">Estimated Total</span>
+                                <span class="text-3xl font-extrabold text-white font-heading" id="calc-total">$30.00</span>
+                                <span class="text-[10px] text-felt-400 block" id="discount-applied-tag"></span>
+                            </div>
+                            <a href="#table-map" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-felt-400 hover:bg-felt-300 text-dark-900 font-bold transition-all text-xs text-center">
+                                Book This Setup Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Table Map Simulator -->
+    <section id="table-map" class="py-24 bg-dark-800 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-felt-400 font-bold uppercase text-xs tracking-widest block mb-2">Live Interactive Preview</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white font-heading">Interactive Table Booking Map</h2>
+                <p class="text-slate-400 mt-4 text-sm sm:text-base">
+                    Click on any highlighted table layout below to select your spot. Available tables are highlighted in <span class="text-felt-400 font-semibold">Neon Green</span>. Occupied tables are in <span class="text-red-400 font-semibold">Crimson</span>.
+                </p>
+            </div>
+
+            <!-- Booking App Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- Grid Side: Map Layout -->
+                <div class="lg:col-span-8 space-y-4">
+                    <div class="flex items-center justify-between bg-dark-900 p-4 rounded-xl border border-white/5 text-xs text-slate-400">
+                        <div class="flex items-center gap-2">
+                            <span class="w-3.5 h-3.5 rounded bg-emerald-500 block"></span>
+                            <span>Available</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-3.5 h-3.5 rounded bg-red-600 block"></span>
+                            <span>Occupied (Live Match)</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-3.5 h-3.5 rounded bg-felt-400 block ring-2 ring-white animate-pulse"></span>
+                            <span>Your Selection</span>
+                        </div>
+                    </div>
+
+                    <!-- Visual Floor Map Wrapper -->
+                    <div class="bg-dark-950 border border-white/10 rounded-3xl p-6 sm:p-12 relative overflow-hidden">
+                        <!-- Compass or Entrance Marker -->
+                        <div class="absolute top-4 left-1/2 -translate-x-1/2 text-[10px] tracking-widest uppercase font-bold text-slate-600 border border-slate-800 rounded px-2.5 py-0.5 bg-dark-900/60">
+                            MAIN CLUB ENTRANCE
+                        </div>
+
+                        <!-- Floorplan layout -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 pt-8">
+                            <!-- Left Wing: Standard Tables -->
+                            <div class="space-y-4">
+                                <h4 class="text-xs uppercase font-bold tracking-widest text-slate-500 border-b border-white/5 pb-2">Championship Hall</h4>
+                                <div class="grid grid-cols-2 gap-4">
+                                    <!-- Table 1 (Occupied) -->
+                                    <button type="button" class="group relative bg-dark-900 border border-red-900 p-4 rounded-2xl flex flex-col items-center justify-center h-28 cursor-not-allowed opacity-80 select-none">
+                                        <div class="w-16 h-8 bg-red-950 border-2 border-red-700 rounded-md relative flex items-center justify-center">
+                                            <span class="text-[9px] font-bold text-red-400">MATCH</span>
+                                        </div>
+                                        <span class="text-[11px] font-bold text-slate-400 mt-2">Table #1</span>
+                                        <span class="text-[9px] text-red-400 mt-0.5 font-semibold">Occupied</span>
+                                    </button>
+
+                                    <!-- Table 2 (Available) -->
+                                    <button type="button" onclick="selectMapTable('2', 'Standard 9-Ft', 15)" id="map-table-2" class="group relative bg-dark-900 border border-emerald-900 hover:border-felt-400 p-4 rounded-2xl flex flex-col items-center justify-center h-28 transition-all hover:scale-105 active:scale-95">
+                                        <div class="w-16 h-8 bg-emerald-950 border-2 border-emerald-500 rounded-md relative flex items-center justify-center group-hover:bg-felt-900 transition-colors">
+                                            <span class="text-[9px] font-bold text-felt-400">9-FT</span>
+                                        </div>
+                                        <span class="text-[11px] font-bold text-white mt-2">Table #2</span>
+                                        <span class="text-[9px] text-emerald-400 mt-0.5 font-semibold">Available</span>
+                                    </button>
+
+                                    <!-- Table 3 (Available) -->
+                                    <button type="button" onclick="selectMapTable('3', 'Standard 9-Ft', 15)" id="map-table-3" class="group relative bg-dark-900 border border-emerald-900 hover:border-felt-400 p-4 rounded-2xl flex flex-col items-center justify-center h-28 transition-all hover:scale-105 active:scale-95">
+                                        <div class="w-16 h-8 bg-emerald-950 border-2 border-emerald-500 rounded-md relative flex items-center justify-center group-hover:bg-felt-900 transition-colors">
+                                            <span class="text-[9px] font-bold text-felt-400">9-FT</span>
+                                        </div>
+                                        <span class="text-[11px] font-bold text-white mt-2">Table #3</span>
+                                        <span class="text-[9px] text-emerald-400 mt-0.5 font-semibold">Available</span>
+                                    </button>
+
+                                    <!-- Table 4 (Occupied) -->
+                                    <button type="button" class="group relative bg-dark-900 border border-red-900 p-4 rounded-2xl flex flex-col items-center justify-center h-28 cursor-not-allowed opacity-80 select-none">
+                                        <div class="w-16 h-8 bg-red-950 border-2 border-red-700 rounded-md relative flex items-center justify-center">
+                                            <span class="text-[9px] font-bold text-red-400">MATCH</span>
+                                        </div>
+                                        <span class="text-[11px] font-bold text-slate-400 mt-2">Table #4</span>
+                                        <span class="text-[9px] text-red-400 mt-0.5 font-semibold">Occupied</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Right Wing: VIP Suites & Pro Trick Area -->
+                            <div class="space-y-4">
+                                <h4 class="text-xs uppercase font-bold tracking-widest text-slate-500 border-b border-white/5 pb-2">Executive Suites</h4>
+                                <div class="grid grid-cols-1 gap-4">
+                                    <!-- Table VIP-1 (Available) -->
+                                    <button type="button" onclick="selectMapTable('VIP-1', 'Imperial Lounge Suite', 25)" id="map-table-VIP-1" class="group relative bg-dark-900 border border-emerald-900 hover:border-felt-400 p-4 rounded-2xl flex items-center justify-between h-20 transition-all hover:scale-[1.03] active:scale-95">
+                                        <div class="flex items-center gap-3">
+                                            <div class="w-12 h-8 bg-emerald-950 border-2 border-felt-400 rounded relative flex items-center justify-center group-hover:bg-felt-900">
+                                                <span class="text-[8px] font-bold text-felt-400">VIP</span>
+                                            </div>
+                                            <div class="text-left">
+                                                <span class="text-[11px] font-bold text-white block">Imperial Suite 1</span>
+                                                <span class="text-[9px] text-slate-400 block">Includes private console & soda bar</span>
+                                            </div>
+                                        </div>
+                                        <div class="text-right">
+                                            <span class="text-[9px] text-emerald-400 font-semibold block">Available</span>
+                                            <span class="text-[10px] text-slate-300 font-bold">$25/hr</span>
+                                        </div>
+                                    </button>
+
+                                    <!-- Table VIP-2 (Occupied) -->
+                                    <div class="group relative bg-dark-900 border border-red-900 p-4 rounded-2xl flex items-center justify-between h-20 opacity-80 select-none">
+                                        <div class="flex items-center gap-3">
+                                            <div class="w-12 h-8 bg-red-950 border-2 border-red-700 rounded relative flex items-center justify-center">
+                                                <span class="text-[8px] font-bold text-red-400">VIP</span>
+                                            </div>
+                                            <div class="text-left">
+                                                <span class="text-[11px] font-bold text-slate-400 block">Grand Suite 2</span>
+                                                <span class="text-[9px] text-slate-500 block">Reserved for private training</span>
+                                            </div>
+                                        </div>
+                                        <div class="text-right">
+                                            <span class="text-[9px] text-red-400 font-semibold block">In Use</span>
+                                            <span class="text-[10px] text-slate-500 font-bold">$25/hr</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bar & Lounge Area Layout Representation -->
+                        <div class="mt-8 pt-4 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+                            <span class="flex items-center gap-2">
+                                <svg class="w-4 h-4 text-felt-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                Custom Soda Bar & Premium Arcade Lounge Corner
+                            </span>
+                            <span class="text-[10px] text-slate-500">Brunswick Gold Crown IV Tables Equipped</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Grid Side: Config & Simulated Action Form -->
+                <div class="lg:col-span-4">
+                    <div class="bg-dark-900 border border-white/10 rounded-3xl p-6 shadow-xl sticky top-24">
+                        <h3 class="text-lg font-bold text-white mb-4 font-heading flex items-center gap-2">
+                            <span class="w-1 h-5 bg-felt-400 rounded"></span> Reservation Portal
+                        </h3>
+
+                        <!-- Initial View (No Table Selected) -->
+                        <div id="booking-prompt-view" class="py-12 text-center space-y-3">
+                            <div class="w-16 h-16 rounded-full bg-dark-800 flex items-center justify-center mx-auto border border-white/5">
+                                <svg class="w-8 h-8 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/></svg>
+                            </div>
+                            <h4 class="text-sm font-bold text-slate-200">Select a Table First</h4>
+                            <p class="text-xs text-slate-400 max-w-xs mx-auto">
+                                Click on any available table (<span class="text-emerald-400 font-semibold">green outline</span>) in the club map layout to configure your reservation.
+                            </p>
+                        </div>
+
+                        <!-- Configured State View (Hidden initially) -->
+                        <div id="booking-config-view" class="hidden space-y-4">
+                            <!-- Quick Summary Box -->
+                            <div class="bg-dark-800 p-4 rounded-2xl border border-felt-400/20">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-xs text-slate-400">Selected Location</span>
+                                    <span class="text-xs text-felt-400 font-bold uppercase tracking-wider bg-felt-950 px-2 py-0.5 rounded border border-felt-500/20" id="portal-table-id">Table #2</span>
+                                </div>
+                                <h4 class="text-white font-bold text-base mt-2" id="portal-table-name">Standard 9-Ft Championship Table</h4>
+                                <span class="text-xs text-slate-400" id="portal-table-rate">$15 / hour base rate</span>
+                            </div>
+
+                            <!-- Simulator form fields -->
+                            <div>
+                                <label class="block text-[10px] font-bold tracking-wider text-slate-400 uppercase mb-1.5">Your Name</label>
+                                <input type="text" id="booking-name" placeholder="Enter player name" class="w-full bg-dark-800 border border-white/10 rounded-xl px-3 py-2.5 text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-1 focus:ring-felt-400">
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-3">
+                                <div>
+                                    <label class="block text-[10px] font-bold tracking-wider text-slate-400 uppercase mb-1.5">Start Time</label>
+                                    <select id="booking-time" class="w-full bg-dark-800 border border-white/10 rounded-xl px-3 py-2.5 text-xs text-slate-100 focus:outline-none focus:ring-1 focus:ring-felt-400">
+                                        <option value="12:00">12:00 PM</option>
+                                        <option value="14:00">2:00 PM</option>
+                                        <option value="16:00">4:00 PM</option>
+                                        <option value="18:00" selected>6:00 PM</option>
+                                        <option value="20:00">8:00 PM</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-[10px] font-bold tracking-wider text-slate-400 uppercase mb-1.5">Duration</label>
+                                    <select id="booking-duration" class="w-full bg-dark-800 border border-white/10 rounded-xl px-3 py-2.5 text-xs text-slate-100 focus:outline-none focus:ring-1 focus:ring-felt-400">
+                                        <option value="1">1 Hour</option>
+                                        <option value="2" selected>2 Hours</option>
+                                        <option value="3">3 Hours</option>
+                                        <option value="4">4 Hours</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <button type="button" onclick="triggerSimulatedBooking()" class="w-full py-3 bg-felt-400 hover:bg-felt-300 text-dark-900 font-bold rounded-xl transition-all shadow-lg shadow-felt-400/20 text-xs">
+                                Confirm Simulated Booking
+                            </button>
+                        </div>
+
+                        <!-- Simulated Success Confirmation (Hidden initially) -->
+                        <div id="booking-success-view" class="hidden py-6 text-center space-y-4">
+                            <div class="w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center mx-auto border border-emerald-500/30 animate-bounce">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                            </div>
+                            <div class="space-y-1">
+                                <h4 class="text-sm font-bold text-white">Booking Confirmed!</h4>
+                                <p class="text-xs text-slate-400">We have locked in your cue practice slot.</p>
+                            </div>
+                            <div class="bg-dark-800 p-3.5 rounded-xl text-left text-xs space-y-1 border border-white/5">
+                                <div class="flex justify-between"><span class="text-slate-400">Player:</span><span class="text-white font-semibold" id="confirm-player">-</span></div>
+                                <div class="flex justify-between"><span class="text-slate-400">Location:</span><span class="text-felt-400 font-semibold" id="confirm-table">-</span></div>
+                                <div class="flex justify-between"><span class="text-slate-400">Time:</span><span class="text-white font-semibold" id="confirm-time">-</span></div>
+                            </div>
+                            <button type="button" onclick="resetBookingPortal()" class="w-full py-2 bg-white/5 hover:bg-white/10 text-xs text-slate-400 rounded-lg border border-white/5">
+                                Set Up Another Booking
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Club Events Calendar / Youth Brackets -->
+    <section id="events" class="py-24 bg-dark-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-start md:items-end justify-between mb-12">
+                <div>
+                    <span class="text-felt-400 font-bold uppercase text-xs tracking-widest block mb-2">Engaging Leagues & Workshops</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white font-heading">Upcoming Lounge Events</h2>
+                </div>
+                <p class="text-slate-400 text-sm md:max-w-sm mt-4 md:mt-0">
+                    Join trick shot clinics, weekly community brackets, and developmental coaching designed to foster clean competitive spirit.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Event Card 1 -->
+                <div class="bg-dark-800 rounded-3xl overflow-hidden border border-white/5 flex flex-col justify-between">
+                    <div>
+                        <div class="h-48 bg-cover bg-center relative" style="background-image: url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=600')">
+                            <div class="absolute inset-0 bg-dark-900/40"></div>
+                            <span class="absolute top-4 left-4 bg-felt-950 text-felt-400 border border-felt-500/20 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase">
+                                Workshop
+                            </span>
+                        </div>
+                        <div class="p-6 space-y-2">
+                            <span class="text-xs text-slate-400">Saturdays at 11:00 AM</span>
+                            <h3 class="text-lg font-bold text-white font-heading">Youth Trick-Shot Academy</h3>
+                            <p class="text-slate-400 text-xs leading-relaxed">
+                                Learn the mechanics of bank shots, jump angles, and premium spin controls under friendly professional guidance.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <a href="#table-map" class="inline-flex items-center gap-2 text-xs font-bold text-felt-400 hover:text-felt-300">
+                            Register For Free Spot 
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Event Card 2 -->
+                <div class="bg-dark-800 rounded-3xl overflow-hidden border border-white/5 flex flex-col justify-between">
+                    <div>
+                        <div class="h-48 bg-cover bg-center relative" style="background-image: url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=600')">
+                            <div class="absolute inset-0 bg-dark-900/40"></div>
+                            <span class="absolute top-4 left-4 bg-felt-950 text-felt-400 border border-felt-500/20 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase">
+                                Friendly Tournament
+                            </span>
+                        </div>
+                        <div class="p-6 space-y-2">
+                            <span class="text-xs text-slate-400">Friday Evenings from 6:00 PM</span>
+                            <h3 class="text-lg font-bold text-white font-heading">Friday Junior Skill-Bracket</h3>
+                            <p class="text-slate-400 text-xs leading-relaxed">
+                                No entry fee, all-skill friendly bracket play for youth players looking to test their precision and speed mechanics.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <a href="#table-map" class="inline-flex items-center gap-2 text-xs font-bold text-felt-400 hover:text-felt-300">
+                            Register For Free Spot 
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Event Card 3 -->
+                <div class="bg-dark-800 rounded-3xl overflow-hidden border border-white/5 flex flex-col justify-between">
+                    <div>
+                        <div class="h-48 bg-cover bg-center relative" style="background-image: url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=600')">
+                            <div class="absolute inset-0 bg-dark-900/40"></div>
+                            <span class="absolute top-4 left-4 bg-felt-950 text-felt-400 border border-felt-500/20 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase">
+                                Lounge Party
+                            </span>
+                        </div>
+                        <div class="p-6 space-y-2">
+                            <span class="text-xs text-slate-400">Sunday Afternoons</span>
+                            <h3 class="text-lg font-bold text-white font-heading">Family Billiard & Shake Socials</h3>
+                            <p class="text-slate-400 text-xs leading-relaxed">
+                                Reserve VIP rooms for birthday celebrations. Includes arcade consoles access and continuous flow of craft milkshakes.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <a href="#table-map" class="inline-flex items-center gap-2 text-xs font-bold text-felt-400 hover:text-felt-300">
+                            Register For Free Spot 
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-950 text-slate-400 text-xs py-12 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-2">
+                    <span class="text-white font-bold tracking-tight">RUGGED<span class="text-felt-400 font-bold">CUES</span></span>
+                    <span class="text-[9px] text-slate-500">| Premium Billiards</span>
+                </div>
+                <div class="flex flex-wrap items-center gap-6">
+                    <a href="#about" class="hover:text-white">The Lounge</a>
+                    <a href="#rates-calc" class="hover:text-white">Pricing Simulator</a>
+                    <a href="#table-map" class="hover:text-white">Map Reservation</a>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/5 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-slate-500">
+                <p>&copy; 2026 Rugged Cues Lounge. All rights reserved. Age-appropriate friendly recreation.</p>
+                <p>123 Break Shot Lane, Downtown District</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Logic Script -->
+    <script>
+        // Track state for the pricing calculator
+        let calcTableType = 'standard'; // 'standard' or 'vip'
+
+        // Live updating ticker in visual cam section
+        function updateLiveTicker() {
+            const now = new Date();
+            const timeString = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+            document.getElementById('live-time-ticker').innerText = 'Live Club Status • ' + timeString;
+        }
+        setInterval(updateLiveTicker, 1000);
+        updateLiveTicker();
+
+        // 1. Pricing Simulator Logic
+        function setCalcTable(type) {
+            calcTableType = type;
+            const stdBtn = document.getElementById('calc-tab-std');
+            const vipBtn = document.getElementById('calc-tab-vip');
+            
+            if (type === 'standard') {
+                stdBtn.className = "py-3.5 px-4 rounded-xl border text-left transition-all duration-300 bg-felt-400/10 border-felt-400 text-white";
+                vipBtn.className = "py-3.5 px-4 rounded-xl border text-left transition-all duration-300 bg-dark-900 border-white/5 text-slate-400 hover:border-white/20";
+            } else {
+                stdBtn.className = "py-3.5 px-4 rounded-xl border text-left transition-all duration-300 bg-dark-900 border-white/5 text-slate-400 hover:border-white/20";
+                vipBtn.className = "py-3.5 px-4 rounded-xl border text-left transition-all duration-300 bg-felt-400/10 border-felt-400 text-white";
+            }
+            updatePriceEstimate();
+        }
+
+        function updatePriceEstimate() {
+            const hourValue = parseInt(document.getElementById('calc-hours').value);
+            document.getElementById('calc-hours-display').innerText = hourValue + (hourValue === 1 ? ' Hour' : ' Hours');
+
+            // Table rates
+            const hourlyRate = (calcTableType === 'standard') ? 15 : 25;
+            let tableTotal = hourlyRate * hourValue;
+
+            // Discount
+            const timeOfDay = document.getElementById('calc-time').value;
+            const discountTag = document.getElementById('discount-applied-tag');
+            if (timeOfDay === 'offpeak') {
+                const discount = tableTotal * 0.20;
+                tableTotal -= discount;
+                discountTag.innerText = "✓ 20% Afternoon Off-Peak discount applied to table!";
+            } else {
+                discountTag.innerText = "";
+            }
+
+            // Addons
+            let addonsTotal = 0;
+            if (document.getElementById('calc-addon-soda').checked) addonsTotal += 8;
+            if (document.getElementById('calc-addon-sliders').checked) addonsTotal += 12;
+
+            const finalEstimate = tableTotal + addonsTotal;
+            document.getElementById('calc-total').innerText = `$${finalEstimate.toFixed(2)}`;
+        }
+
+        // Initialize Price Calculation
+        updatePriceEstimate();
+
+
+        // 2. Interactive Booking Portal Map Simulator
+        let selectedTableId = null;
+        let selectedTableName = "";
+        let selectedTableRate = 0;
+
+        function selectMapTable(tableId, tableName, hourlyRate) {
+            // Remove selection state visual highlights from previous selection
+            if (selectedTableId) {
+                const prevElem = document.getElementById(`map-table-${selectedTableId}`);
+                if (prevElem) {
+                    prevElem.classList.remove('ring-4', 'ring-felt-400', 'border-felt-400');
+                    prevElem.classList.add('border-emerald-900');
+                }
+            }
+
+            // Assign new selection
+            selectedTableId = tableId;
+            selectedTableName = tableName;
+            selectedTableRate = hourlyRate;
+
+            // Highlight newly selected element
+            const currElem = document.getElementById(`map-table-${tableId}`);
+            if (currElem) {
+                currElem.classList.remove('border-emerald-900');
+                currElem.classList.add('ring-4', 'ring-felt-400', 'border-felt-400');
+            }
+
+            // Change views inside Portal widget
+            document.getElementById('booking-prompt-view').classList.add('hidden');
+            document.getElementById('booking-success-view').classList.add('hidden');
+            document.getElementById('booking-config-view').classList.remove('hidden');
+
+            // Populate preview details
+            document.getElementById('portal-table-id').innerText = `Table #${tableId}`;
+            document.getElementById('portal-table-name').innerText = tableName;
+            document.getElementById('portal-table-rate').innerText = `$${hourlyRate} / hour base rate`;
+        }
+
+        function triggerSimulatedBooking() {
+            const nameInput = document.getElementById('booking-name').value.trim();
+            const playerName = nameInput || "Passionate Guest";
+            const startHour = document.getElementById('booking-time').value;
+            const duration = document.getElementById('booking-duration').value;
+
+            // Populate confirmation details
+            document.getElementById('confirm-player').innerText = playerName;
+            document.getElementById('confirm-table').innerText = `Table #${selectedTableId} (${selectedTableName})`;
+            document.getElementById('confirm-time').innerText = `Starting at ${startHour} for ${duration} ${duration === '1' ? 'Hour' : 'Hours'}`;
+
+            // Switch view
+            document.getElementById('booking-config-view').classList.add('hidden');
+            document.getElementById('booking-success-view').classList.remove('hidden');
+        }
+
+        function resetBookingPortal() {
+            // Deselect table styling
+            if (selectedTableId) {
+                const prevElem = document.getElementById(`map-table-${selectedTableId}`);
+                if (prevElem) {
+                    prevElem.classList.remove('ring-4', 'ring-felt-400', 'border-felt-400');
+                    prevElem.classList.add('border-emerald-900');
+                }
+            }
+
+            selectedTableId = null;
+            selectedTableName = "";
+            selectedTableRate = 0;
+
+            // Reset input fields
+            document.getElementById('booking-name').value = "";
+
+            // Switch view back to setup prompt
+            document.getElementById('booking-success-view').classList.add('hidden');
+            document.getElementById('booking-config-view').classList.add('hidden');
+            document.getElementById('booking-prompt-view').classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
